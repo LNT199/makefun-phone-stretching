@@ -1,4 +1,4 @@
-"""Print the entry and save it when the output directory is writable."""
+"""Print the phone excuse and save it when the output path is writable."""
 
 entry = "Maya, my last 1% replied 'yes, 6 a.m. run' to your boss. He's stretching."
 print(entry)
